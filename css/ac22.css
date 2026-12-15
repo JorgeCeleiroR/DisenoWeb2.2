@@ -1,0 +1,31 @@
+body {
+    background-color: #f5f6f8;
+    text-align: center;
+}
+
+header, footer {
+    background-color: #172235;
+    color: white;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+}
+
+a:focus {
+    outline: 3px solid #1689ef;
+}
+
+main {
+    padding: 30px;
+}
+
+h2 {
+    font-size: 22px;
+}
+
+strong {
+    font-size: 20px;
+}
