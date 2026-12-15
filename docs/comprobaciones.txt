@@ -1,0 +1,13 @@
+A 320, 375 y 640 px se muestra una tarjeta por fila.
+A 768, 1024, 1200 y 1280 px se muestran dos para que las fotos se vean grandes.
+
+Las cuatro fotos se cargan completas. Las tarjetas no se solapan y se puede
+leer el contenido sin desplazar la página hacia los lados.
+
+Con Tab se pasa de Inicio a Catálogo y se ve un borde azul.
+Con Mayús + Tab se vuelve a Inicio y con Intro se abre la portada.
+
+El título principal es un h1 y los nombres de productos son h2.
+Cada imagen tiene una descripción alternativa.
+El contraste del texto blanco sobre el fondo oscuro es de 15,9 a 1.
+
